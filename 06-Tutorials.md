@@ -43,5 +43,5 @@ like this.
 
  [1]: http://forums.adobe.com/community/muse
  [2]: http://jquery.com
- [3]: ./04-Content%20Tags.md
+ [3]: ./04-Content%20Tags
  [4]: ./03-Parameter%20Tags.md
